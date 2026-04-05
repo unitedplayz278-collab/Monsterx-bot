@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MonsterX | All-In-One Power</title>
+    <style>
+        :root {
+            --gradient: linear-gradient(45deg, #ff416c, #3f5efb);
+            --bg: #0a0a0c;
+            --card: #16161a;
+            --text: #ffffff;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+            background: rgba(0, 0, 0, 0.9);
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 2px solid #ff416c;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo-box { display: flex; align-items: center; gap: 10px; }
+        .logo-img { width: 40px; height: 40px; border-radius: 50%; border: 2px solid #3f5efb; object-fit: cover; }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: radial-gradient(circle at center, rgba(63, 94, 251, 0.1), transparent);
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 900;
+        }
+
+        .btn-container {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .btn {
+            background: var(--gradient);
+            color: white;
+            padding: 14px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            width: 200px;
+            box-shadow: 0 4px 15px rgba(255, 65, 108, 0.3);
+            transition: 0.3s;
+        }
+
+        .btn-support {
+            background: transparent;
+            border: 2px solid #3f5efb;
+            box-shadow: none;
+        }
+
+        .btn:active { transform: scale(0.95); }
+
+        .section-title {
+            text-align: center;
+            font-size: 1.5rem;
+            margin-top: 40px;
+            color: #ff416c;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .grid {
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+        }
+
+        .card {
+            background: var(--card);
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid #3f5efb;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-left: 4px solid #ff416c;
+            transform: translateY(-5px);
+        }
+
+        .card h3 { margin-top: 0; color: #3f5efb; font-size: 1.2rem; }
+        .card p { font-size: 0.9rem; color: #bbb; line-height: 1.5; }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            border-top: 1px solid #222;
+            color: #555;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo-box">
+            <img src="https://i.postimg.cc/QtwZtZCm/Gemini-Generated-Image-sal9zqsal9zqsal9.png" class="logo-img">
+            <span style="font-weight:bold; font-size:1.2rem;">MonsterX</span>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <h1>MonsterX All-In-One</h1>
+        <p>Premium Protection & High-Quality Features for your Server.</p>
+        
+        <div class="btn-container">
+            <!-- Invite Button -->
+            <a href="https://discord.com/oauth2/authorize?client_id=1483384214228303913&permissions=8&integration_type=0&scope=bot" class="btn">Invite Now</a>
+            <!-- Support Server Button -->
+            <a href="https://discord.gg/janndNf2Q8" class="btn btn-support">Support Server</a>
+        </div>
+    </div>
+
+    <h2 class="section-title">Core Features</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>🛡️ Advanced Anti-Nuke</h3>
+            <p>Stops mass bans, kicks, and channel deletions instantly. Military grade security.</p>
+        </div>
+        <div class="card">
+            <h3>🔨 Auto-Moderation</h3>
+            <p>Smart filters for spam, links, and bad words to keep your community clean.</p>
+        </div>
+        <div class="card">
+            <h3>🎵 Music System</h3>
+            <p>Crystal clear audio from YouTube, Spotify, and Soundcloud with zero lag.</p>
+        </div>
+        <div class="card">
+            <h3>📊 Detailed Logging</h3>
+            <p>Keep track of every single move in your server. Everything is recorded.</p>
+        </div>
+        <div class="card">
+            <h3>📈 Ranking & XP</h3>
+            <p>Engage your members with custom rank cards and a fun leveling system.</p>
+        </div>
+        <div class="card">
+            <h3>⚙️ Fully Customizable</h3>
+            <p>Change every setting to fit your server's needs. You have total control.</p>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 MonsterX Development. All rights reserved.
+    </footer>
+
+</body>
+</html>
